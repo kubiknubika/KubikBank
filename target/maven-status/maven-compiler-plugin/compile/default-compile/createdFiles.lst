@@ -1,0 +1,12 @@
+com/kubik/bank/repository/UserRepository.class
+com/kubik/bank/repository/TransactionRepository.class
+com/kubik/bank/KubikBankApplication.class
+com/kubik/bank/repository/AccountRepository.class
+com/kubik/bank/dto/TransferMoneyRequest.class
+com/kubik/bank/service/BankService.class
+com/kubik/bank/domain/Transaction.class
+com/kubik/bank/domain/User.class
+com/kubik/bank/config/OpenApiConfig.class
+com/kubik/bank/api/BankController.class
+com/kubik/bank/dto/CreateAccountRequest.class
+com/kubik/bank/domain/Account.class

@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: KubikBank
+
+  # Подключение к БД
+  datasource:
+    url: jdbc:postgresql://localhost:5432/kubikbank
+    username: kubik
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  # Настройки ORM (Hibernate)
+  jpa:
+    # В проде так делать нельзя, но для dev'а:
+    # auto: создаст таблицы в БД сама на основе Java-классов
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true # Будем видеть SQL запросы в консоли
+
+springdoc:
+  swagger-ui:
+    path: /docs
+  # Добавляем вот это, чтобы Swagger понимал, где он находится
+  api-docs:
+    path: /v3/api-docs
+  default-produces-media-type: application/json

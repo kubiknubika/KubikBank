@@ -1,0 +1,15 @@
+/workspaces/KubikBank/src/main/java/com/kubik/bank/KubikBankApplication.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/api/AccountController.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/dto/CreateAccountRequest.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/dto/TransferMoneyRequest.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/service/BankService.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/api/BankController.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/repository/TransactionRepository.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/service/TransferService.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/domain/Account.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/domain/User.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/config/OpenApiConfig.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/repository/UserRepository.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/domain/Transaction.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/repository/AccountRepository.java
+/workspaces/KubikBank/src/main/java/com/kubik/bank/api/AuthController.java

@@ -1,0 +1,21 @@
+# Java
+target/
+*.class
+.mvn/
+mvnw
+mvnw.cmd
+*.jar
+
+# Go
+kubik_chat_lite/chat  # Бинарник (если собирал)
+*.exe
+*.test
+
+# IDE & System
+.idea/
+.vscode/
+.DS_Store
+.env
+
+# Logs
+*.log
